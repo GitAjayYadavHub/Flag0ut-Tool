@@ -1,2 +1,2 @@
-# Flag0ut-Tool
-Fature flag management tool.
+# CareTrix
+CareTrix – Modern Healthcare Platform.
